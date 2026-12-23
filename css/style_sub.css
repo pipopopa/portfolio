@@ -181,10 +181,11 @@ a.back{
     gap: 12px;
     max-width: 760px;
     margin: 30px auto 20px;
+    font-size: 13px;
 }
 
 .product-navigation__link{
-    padding: 14px 18px;
+    padding: 12px 22px;
     background-color: #527982;
     color: #fff;
     border-radius: 8px;
